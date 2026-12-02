@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f5">
+    <title>A Little Something for You 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background decoration -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Music -->
+    
+
+   <button class="music-btn" onclick="sendLove()">
+    💗 Send some love
+</button>
+
+    <main class="container">
+
+        <!-- SCREEN 1: WELCOME -->
+        <section class="screen active" id="screen1">
+
+            <div class="top-tag">A LITTLE SURPRISE FOR YOU</div>
+
+            <div class="big-heart">💗</div>
+
+            <h1>Hey, Beautiful!</h1>
+
+            <p class="subtitle">
+                I have something special for you.
+                It's small, but made with a lot of thought.
+            </p>
+
+            <div class="envelope" onclick="openGift()">
+                <div class="envelope-icon">💌</div>
+                <span>Tap to open your surprise</span>
+            </div>
+
+            <button class="primary-btn" onclick="openGift()">
+                Open Your Gift ✨
+            </button>
+
+            <p class="tiny-text">P.S. Don't skip anything! 🙈</p>
+
+        </section>
+
+
+        <!-- SCREEN 2: VIRTUAL HOODIE -->
+        <!-- SCREEN 2: VIRTUAL HOODIE -->
+        <section class="screen" id="screen2">
+
+            <div class="top-tag" id="hoodieTag">A LITTLE WARMTH FOR YOU</div>
+
+            <h1>Something for you!</h1>
+
+            <div class="hoodie-area">
+                <div class="sparkle sparkle1">✨</div>
+                <button type="button" class="hoodie-btn" id="hoodieIcon" onclick="toggleHoodie()" aria-label="Put on virtual hoodie">
+                    🧥
+                </button>
+                <div class="sparkle sparkle2">💗</div>
+                <p class="hoodie-hint" id="hoodieHint">Tap the hoodie to put it on 👆</p>
+            </div>
+
+            <h2 id="hoodieTitle">Your Virtual Hoodie</h2>
+
+            <p class="subtitle">
+                I wish I could give you my hoodie today.
+                Since I can't, here's a virtual one.
+                Imagine it's warm, cozy and smells like happiness. ❤️
+            </p>
+
+            <div class="note" id="hoodieNote">
+                "Whenever you feel cold, remember someone
+                wishes they could keep you warm."
+            </div>
+
+            <button type="button" class="primary-btn" onclick="goTo('screen3')">
+                Let's see our memories 📸
+            </button>
+
+        </section>
+
+        <!-- SCREEN 3: PHOTO MEMORIES -->
+        <section class="screen" id="screen3">
+
+            <div class="top-tag">LITTLE MOMENTS</div>
+
+            <h1>Some Special Memories 📸</h1>
+
+            <p class="subtitle">
+                Some moments are ordinary,
+                until the right person becomes a part of them.
+            </p>
+
+            <div class="gallery">
+
+                <div class="polaroid rotate-left">
+                    <img src="assets/photo1.jpg"
+                         alt="A special memory">
+                    <p>A little moment to remember 💗</p>
+                </div>
+
+                <div class="polaroid rotate-right">
+                    <img src="assets/photo2.jpg"
+                         alt="Another special memory">
+                    <p>One of my favourite views ✨</p>
+                </div>
+
+                <div class="polaroid rotate-left">
+                    <img src="assets/photo3.jpg"
+                         alt="A beautiful memory">
+                    <p>Because memories matter 🌸</p>
+                </div>
+
+            </div>
+
+            <button class="primary-btn" onclick="goTo('screen4')">
+                One more thing... 💌
+            </button>
+
+        </section>
+
+
+        <!-- SCREEN 4: REASONS -->
+        <section class="screen" id="screen4">
+
+            <div class="top-tag">A FEW LITTLE THINGS</div>
+
+            <h1>Do you know something? 🌷</h1>
+
+            <p class="subtitle">
+                There are a few things that make you special.
+            </p>
+
+            <div class="reason-box">
+
+                <div class="reason" id="reasonText">
+                    Tap below to discover something...
+                </div>
+
+                <button class="primary-btn" onclick="nextReason()">
+                    Tell me more 💗
+                </button>
+
+                <p class="counter" id="counter">
+                    0 / 5
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 5: FINAL SURPRISE -->
+        <section class="screen" id="screen5">
+
+            <div class="final-hearts">💗💕💗</div>
+
+            <div class="top-tag">DECEMBER 3</div>
+
+            <h1>Happy Heather Day!</h1>
+
+            <p class="final-message">
+                Maybe it's just another day for the world,
+                but I wanted to make this one a little special for you.
+            </p>
+
+            <div class="final-card">
+                <h2>To someone special 🌸</h2>
+
+                <p>
+                    I hope your days are filled with smiles,
+                    your heart stays happy, and you always
+                    have reasons to feel special.
+                </p>
+
+                <h2>Stay the way you are. ❤️</h2>
+            </div>
+
+            <div class="big-heart">💖</div>
+
+            <p class="tiny-text">
+                Made with a little extra love, just for you.
+            </p>
+
+            <button class="secondary-btn" onclick="restart()">
+                Experience it again ↻
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
